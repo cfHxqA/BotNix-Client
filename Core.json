@@ -12,7 +12,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/BotNix.ClientApp.runtimeconfig.json"
   },
   {
-    "md5": "cb5248b725e6c6b6ea79e09259e47810",
+    "md5": "dfe4d53e8a783488782c29ac07cf0eee",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Updater.dll"
   },
   {
@@ -20,7 +20,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Communication.Client.dll"
   },
   {
-    "md5": "7fcb99ca81c83e4ec33e2cf3d5b808cc",
+    "md5": "2e9b6f24303e8c124eaa29a29440d566",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Utilities.dll"
   },
   {
