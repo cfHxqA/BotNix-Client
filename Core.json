@@ -1,30 +1,30 @@
 [
   {
-    "md5": "4221e8a24b1287d377724d182b9f20a7",
+    "md5": "6e042c926764d3475f5ab4ab1b17dd42",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/BotNix.ClientApp.deps.json"
   },
   {
-    "md5": "ad24073de08714802c9cd93f1ac6a33f",
+    "md5": "dcfb538cdefd8787c5d4b769afe75fce",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/BotNix.ClientApp.dll"
   },
   {
-    "md5": "f126f98c5b3b3be7f5c70c0bac30e646",
+    "md5": "a63378da0a01de85d20e58d310330875",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/BotNix.ClientApp.runtimeconfig.json"
   },
   {
-    "md5": "85afb99b671a3d08b5be1082c667affa",
+    "md5": "cb5248b725e6c6b6ea79e09259e47810",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Updater.dll"
   },
   {
-    "md5": "5e72eefadd1fc2e13e83d2084df6d7f1",
+    "md5": "68082ade70e1fff794b38332e5ef1c9f",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Communication.Client.dll"
   },
   {
-    "md5": "c15acfa48b315add056e8f4f6adf5391",
+    "md5": "7fcb99ca81c83e4ec33e2cf3d5b808cc",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Utilities.dll"
   },
   {
-    "md5": "107858a22c905c00b7cc21f27e4c501f",
+    "md5": "bd886fc357f20a88d90fe06abe38cc12",
     "url": "https://raw.githubusercontent.com/cfHxqA/BotNix-Client/master/Core/BotNix.Communication.Shared.dll"
   }
 ]
